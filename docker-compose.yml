@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  traffic-simulation:
+    build: .
+    container_name: smart-traffic-ai-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+      - SUMO_HOME=/usr/share/sumo
+    restart: unless-stopped

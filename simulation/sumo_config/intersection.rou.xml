@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="13.89" guiShape="passenger"/>
+    <vType id="emergency" accel="4.0" decel="6.0" sigma="0.2" length="6.5" minGap="1.5" maxSpeed="22.22" guiShape="emergency" color="1,0,0"/>
+    
+    <route id="N_S" edges="N2C C2S"/>
+    <route id="N_E" edges="N2C C2E"/>
+    <route id="N_W" edges="N2C C2W"/>
+    <route id="S_N" edges="S2C C2N"/>
+    <route id="S_E" edges="S2C C2E"/>
+    <route id="S_W" edges="S2C C2W"/>
+    <route id="E_W" edges="E2C C2W"/>
+    <route id="E_N" edges="E2C C2N"/>
+    <route id="E_S" edges="E2C C2S"/>
+    <route id="W_E" edges="W2C C2E"/>
+    <route id="W_N" edges="W2C C2N"/>
+    <route id="W_S" edges="W2C C2S"/>
+
+    <vehicle id="car_0" type="car" route="N_S" depart="0" departSpeed="max"/>
+    <vehicle id="car_1" type="car" route="E_W" depart="1" departSpeed="max"/>
+</routes>
